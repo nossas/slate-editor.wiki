@@ -18,3 +18,6 @@ curl -s https://gist.githubusercontent.com/gabrielrtakeda/ad4646ac01be7a6d2acb76
 
 # Gist
 [[Nossas] Slate Editor: state object migration from < v2.3 to v2.6](https://gist.github.com/gabrielrtakeda/ad4646ac01be7a6d2acb769d8fa69113)
+
+# Issue
+[Script to normalize the slate-editor's nested node nossas/bonde-client#641](https://github.com/nossas/bonde-client/issues/641)
