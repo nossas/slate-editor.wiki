@@ -10,7 +10,7 @@ Guide to migrate the slate object from < v2.4  to v2.6
 - `yarn add lodash json-stringify-pretty-compact escape-json-node --save` (install dependencies)
 - download the script using the command below:
 ```
-curl -s https://gist.githubusercontent.com/gabrielrtakeda/ad4646ac01be7a6d2acb769d8fa69113/raw/d4543c8ba794956aff54e3b3d3611a788e84d181/slate-editor-state-object-migration.js
+curl -s https://gist.githubusercontent.com/gabrielrtakeda/ad4646ac01be7a6d2acb769d8fa69113/raw/ba832904dce897e092a7a9ed962d1cb9ad611613/slate-editor-state-object-migration.js
 ```
 - update the `updateSQL` function with your database table data
 - `node ./migration.js > migration.sql` (execute the script)
